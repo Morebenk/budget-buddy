@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-24T13:48:57.720Z",
+  "generated": "2026-12-05T07:54:23.915Z",
   "server": {
     "name": "Budget Buddy",
     "members": 64
   },
   "totals": {
-    "open": 1,
-    "offering": 1,
+    "open": 0,
+    "offering": 0,
     "seeking": 0
   },
   "services": [
@@ -37,7 +37,7 @@
     },
     {
       "name": "Prime",
-      "offering": 1,
+      "offering": 0,
       "seeking": 0
     },
     {
